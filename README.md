@@ -1,70 +1,38 @@
-\# DACA Portfoolio
+# DACA Portfoolio
 
-&#x20;
+**Programm:** Data Analyst Career Accelerator (DACA)  
+**Osaleja:** Helena T  
+**Algus:** 21.09.2026
 
-\*\*Programm:\*\* Data Analyst Career Accelerator (DACA)
-
-\*\*Osaleja:\*\* Helena T
-
-\*\*Algus:\*\* 21.09.2026
-
-&#x20;
-
-\## Kirjeldus
-
-&#x20;
+## Kirjeldus
 
 See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 
-&#x20;
+## Projektid
 
-\## Projektid
+### Week 0: Onboarding
 
-&#x20;
+- GitHub seadistamine ✅
+- Supabase seadistamine ✅
 
-\### Week 0: Onboarding
+### Week 1: SQL Põhitõed
 
-\- GitHub seadistamine ✅
+- Uurisin Sales tabelit SQL päringutega (`SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `DISTINCT`, `COUNT(*)`) ✅
+- Leidsin, et tabelis on 15 234 rida ja 12 veergu ning puudu on 1487 kliendi andmed ✅
+- Osalesin meeskonna andmemaastiku koostamisel ✅
 
-\- Supabase seadistamine ✅
+### Week 2: SQL Andmete Puhastamine
 
-&#x20;
+- Puhastasin Customers tabelit (`DELETE` + `WHERE`, `UPDATE` + `SET`, `COALESCE`, `CASE WHEN`, `TRIM`/`INITCAP`) ✅
 
-\### Week 1: SQL Põhitõed
+## Oskused
 
-\- Uurisin Sales tabelit SQL päringutega (SELECT, WHERE, ORDER BY, LIMIT, DISTINCT, COUNT(*)) ✅
-\- Leidsin, et tabelis on 15234 rida ja 12 veergu ning puudu on 1487 kliendi andmed ✅
-\- Osalesin meeskonna andmemaastiku koostamisel ✅
+- **SQL:** PostgreSQL, Supabase
+- **Python:** pandas, plotly *(tulemas...)*
+- **Visualiseerimine:** Power BI / Streamlit *(tulemas...)*
+- **Tööriistad:** Git, GitHub, VS Code
 
-&#x20;
+## Kontakt
 
-\### Week 2: SQL Andmete Puhastamine
-
-\- Puhastasin Customers tabelit (DELETE + WHERE, UPDATE + SET, COALESCE, CASE WHEN, TRIM/INITCAP) ✅
-
-&#x20;
-
-\## Oskused
-
-&#x20;
-
-\- \*\*SQL:\*\* PostgreSQL, Supabase
-
-\- \*\*Python:\*\* pandas, plotly (tulemas...)
-
-\- \*\*Visualiseerimine:\*\* Power BI / Streamlit (tulemas...)
-
-\- \*\*Tööriistad:\*\* Git, GitHub, VS Code
-
-&#x20;
-
-\## Kontakt
-
-&#x20;
-
-\- \*\*GitHub:\*\* github.com/katebush86 (https://github.com/katebush86)
-
-\- \*\*Email:\*\* toompalu.helena@gmail.com
-
-
-
+- **GitHub:** [github.com/katebush86](https://github.com/katebush86)
+- **Email:** toompalu.helena@gmail.com
