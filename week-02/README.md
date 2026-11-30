@@ -5,9 +5,8 @@ Meeskonnatöös vastutasin **rolli B: Kliendiandmed** eest -- uurisin ja puhasta
 
 ## Mida ma tegin
 - Lõin `customers` tabelist testkoopia (`customers_test`), et muudatused ei mõjutaks algandmeid
-- Kontrollisin andmekvaliteeti: duplikaadid, puuduvad nimed, linnanimede kujud ja puuduvad kontaktandmed
-- Ühtlustasin linnanimed (`INITCAP` + `TRIM`) ja e-mailid väiketähtedeks (`LOWER` + `TRIM`)
-- Asendasin puuduvad eesnimed väärtusega "Tundmatu" ja proovisin telefoninumbrite standardiseerimist (`CASE WHEN`)
+- Kontrollisin andmekvaliteeti: duplikaatsed e-mailid, puuduvad nimed, linnanimede kujud ja puuduvad kontaktandmed
+- Boonusena ühtlustasin linnanimed (`INITCAP` + `TRIM`) ja e-mailid väiketähtedeks (`LOWER` + `TRIM`)
 - Koostasin kliendiandmete puhastamisraporti meeskonna koondraporti jaoks
 
 ## Tulemused
@@ -25,7 +24,7 @@ Tabelis oli 3150 rida.
 - Enne `UPDATE` või `DELETE` käske tasub alati teha testkoopia (`CREATE TABLE ... AS SELECT`)
 - `GROUP BY` + `HAVING COUNT(*) > 1` aitab leida duplikaate
 - `COUNT(*) FILTER (WHERE ...)` võimaldab ühe päringuga lugeda mitut puuduvate andmete tüüpi
-- Tekstiväärtused (linnad, e-mailid) vajavad ühtlustamist, muidu sama linn loetakse mitmeks erinevaks
+- Tekstiväärtused (linnad, e-mailid) vajavad ühtlustamist, muidu loetakse sama linn mitmeks erinevaks
 
 ## Failid
 - `individual/week2_customer_cleaning.sql` -- minu SQL päringud (analüüs + puhastus)
