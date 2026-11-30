@@ -35,4 +35,4 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 ## Kontakt
 
 - **GitHub:** [github.com/katebush86](https://github.com/katebush86)
-- **Email:** toompalu.helena@gmail.com
+- **Email:** toompalu.helena (at) gmail.com
