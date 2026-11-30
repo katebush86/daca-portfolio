@@ -1,7 +1,7 @@
 # Nädal 1: SQL Basics -- UrbanStyle'i müügiandmete uurimine
 
 ## Mida ma tegin
-- Uurisin 'Sales' tabelit SQL päringutega (`SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `DISTINCT`, `COUNT(*)`, `GROUP BY`)
+- Uurisin 'sales' tabelit SQL päringutega (`SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `DISTINCT`, `COUNT(*)`, `GROUP BY`)
 - Leidsin, et tabelis on 15234 rida ja 12 veergu ning puudu on 1487 kliendi andmed
 - Osalesin meeskonna andmemaastiku koostamisel
 
