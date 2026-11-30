@@ -1,7 +1,7 @@
 # Nädal 8: Python ETL pipeline -- UrbanStyle'i nädalaraport
 
 ## Minu roll
-Grupitöös oli minu roll **B: Data Processing** -- kirjutasin pipeline'i `transform.py` faili.
+Grupitöös oli minu roll **B: Data Processing** -- kirjutasin pipeline'i `transform.py` faili. Lisaks tegin rolli D `pipeline.py` esimese versiooni.
 
 ## Mida ma tegin
 Grupitöös kirjutasin funktsioonid, mis:
@@ -9,6 +9,8 @@ Grupitöös kirjutasin funktsioonid, mis:
 - arvutavad iga nädala käibe, tellimuste arvu ja keskmise tellimuse
 - arvutavad perioodi põhinäitajad
 - ühendavad müügi- ja kliendiandmed
+
+Lisaks tegin rolli D `pipeline.py` esimese versiooni, mis käivitab kõik moodulid järjest ning logib iga etapi ja vead. Selle ülesehitus, logimine ja veakäsitlus on tiimi lõplikus versioonis alles.
 
 Funktsioonid testisin Supabase'i päris andmetega.
 
@@ -25,7 +27,7 @@ Individuaalses töös panin kokku lihtsa ETL pipeline'i põhja: andmete lugemine
 - Lihtsad `assert` testid annavad kindluse, et funktsioon teeb seda, mida peab
 
 ## AI kasutamine
-Individuaalses töös aitas Claude leida, miks Supabase'ist tuli tühi tulemus (puudus RLS lugemisõigus), ning selgitas ja aitas kirjutada filtreerimise, RFM-i ja pipeline'i etappe. Grupitöös kirjutas Claude minu `transform.py` funktsioonid; mina kontrollisin neid meie päris veergude ja kursuse töövihiku reeglite järgi ning lasin koodi mitu korda lihtsamaks teha.
+Individuaalses töös aitas Claude leida, miks Supabase'ist tuli tühi tulemus (puudus RLS lugemisõigus), ning selgitas ja aitas kirjutada filtreerimise, RFM-i ja pipeline'i etappe. Grupitöös kirjutas Claude minu `transform.py` funktsioonid ja `pipeline.py` esimese versiooni; mina kontrollisin neid meie päris veergude ja kursuse töövihiku reeglite järgi ning lasin koodi mitu korda lihtsamaks teha.
 
 ## Failid
 - `individual/extract.py`, `transform.py`, `load.py`, `pipeline.py` -- minu ETL pipeline'i põhi
